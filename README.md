@@ -1,0 +1,1 @@
+# NewMag.WinApp
